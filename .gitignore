@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables
+.env
+backend/.env
+
+# Cache data
+data/*.json
+
+# Build output
+frontend/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Misc
+*.tgz
+.env.local
+PROJECT_SUMMARY.md
+QUICKSTART.md
+.env.development.local
+.env.test.local
+.env.production.local
